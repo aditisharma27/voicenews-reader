@@ -71,7 +71,7 @@ const App = () => {
 
   useEffect(() => {
     alanBtn({
-      key: "39f45c25f64f4f8dbae4787777096bfb2e956eca572e1d8b807a3e2338fdd0dc/stage",
+      key: "a34d5123c3619744ecece6ed8c745c3e2e956eca572e1d8b807a3e2338fdd0dc/stage",
       onCommand: ({ command, articles, number }) => {
         if (command === "newHeadlines") {
           setNewsArticles(articles);
