@@ -9,7 +9,6 @@ import useVoiceRecognition from "./hooks/useVoiceRecognition";
 // import VoiceTest from "./components/VoiceTest";
 import axios from "axios";
 
-
 const LogoContainer = styled("div")(({ theme }) => ({
   padding: "30px 5%",
   display: "flex",
@@ -24,7 +23,6 @@ const LogoContainer = styled("div")(({ theme }) => ({
   },
 }));
 
-
 const InfoContainer = styled("div")(({ theme }) => ({
   display: "flex",
   padding: "40px 5%",
@@ -38,7 +36,6 @@ const InfoContainer = styled("div")(({ theme }) => ({
     padding: "24px 6%",
   },
 }));
-
 
 const Card = styled("div")(({ theme }) => ({
   display: "flex",
@@ -78,8 +75,6 @@ const Card = styled("div")(({ theme }) => ({
   },
 }));
 
-
-
 const LogoImg = styled("img")(({ theme }) => ({
   width: "min(420px, 85vw)",
   height: "auto",
@@ -92,7 +87,6 @@ const LogoImg = styled("img")(({ theme }) => ({
     width: "90%",
   },
 }));
-
 
 const App = () => {
   const [activeArticle, setActiveArticle] = useState(0);
@@ -450,7 +444,7 @@ const App = () => {
     <div
       style={{
         minHeight: "100vh",
-       background: "linear-gradient(135deg, #211A3D, #483675, #7861B5)",
+        background: "linear-gradient(135deg, #211A3D, #483675, #7861B5)",
         color: "white",
         overflow: "hidden",
         paddingBottom: "120px",
@@ -496,10 +490,10 @@ const App = () => {
       </Button>
 
       <LogoContainer>
-      <LogoImg
-  src="/voicenews-reader/news-reader-hero.png"
-  alt="AI News Reader illustration"
-/>
+        <LogoImg
+          src="/news-reader-hero.png"
+          alt="AI News Reader illustration"
+        />
         {!showNews && (
           <InfoContainer>
             <Card>
@@ -524,8 +518,6 @@ const App = () => {
             </Card>
           </InfoContainer>
         )}
-
-       
       </LogoContainer>
       {isLoading && (
         <Typography variant="h6" align="center">
@@ -535,7 +527,7 @@ const App = () => {
       {showNews && newsArticles.length > 0 && (
         <NewsCards articles={newsArticles} activeArticle={activeArticle} />
       )}
-       <Footer /> 
+      <Footer />
     </div>
   );
 };
