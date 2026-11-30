@@ -3,7 +3,7 @@ import '../src/components/NewsCard/Styles.css'
 const Footer = () => {
     return (
         <div className='footer'>
-          <h3>All Rights are reserved &copy; aditisharma23</h3>
+          <h2>All Rights are reserved &copy; aditisharma</h2>
         </div>
     )
 }
