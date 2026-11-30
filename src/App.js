@@ -444,7 +444,7 @@ const App = () => {
     fetchNews();
   }, []);
 
-  const { isListening, transcript, startListening, stopListening } =
+  const { isListening, startListening, stopListening } =
     useVoiceRecognition(handleVoiceCommand);
   return (
     <div
